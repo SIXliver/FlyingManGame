@@ -1,4 +1,25 @@
+boolean upHeld = false;
+boolean downHeld = false;
 Player player;
+
+void keyPressed() {
+  if (keyCode == DOWN) {
+    downHeld = true;
+  }
+  
+  if (keyCode == UP) {
+    upHeld = true;
+  }
+}
+
+void keyReleased() {
+  if (keyCode == DOWN) {
+    downHeld = false;
+  }
+  if (keyCode == UP) {
+    upHeld = false;
+  }
+}
 
 void setup() {
   size(600, 400);
