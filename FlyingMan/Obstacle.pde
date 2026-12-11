@@ -3,10 +3,11 @@ PVector position;
 PVector velocity;
 PVector acceleration;
 float radius;
+boolean scored = false;
 
   Obstacle(float startX, float startY, float startRadius) {
     position = new PVector(startX, startY);
-    velocity = new PVector(-4, 0);
+    velocity = new PVector(-8, 0);
     acceleration = new PVector(0, 0);
     radius = startRadius;
   }
